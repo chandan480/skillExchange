@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Title (e.g. Need roof repair)" />
+
+    <EditText
+        android:id="@+id/editDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Detailed description" />
+
+    <EditText
+        android:id="@+id/editSkill"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Skill Required (e.g. Carpenter)" />
+
+    <EditText
+        android:id="@+id/editPoints"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Hours (Skill Points)"
+        android:inputType="number" />
+
+</LinearLayout>
